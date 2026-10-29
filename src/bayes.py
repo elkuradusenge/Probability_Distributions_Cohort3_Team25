@@ -2,6 +2,8 @@
 import csv
 import re
 
+import utils.transport
+import utils.session
 WORD_RE = re.compile(r"[a-z']+")
 
 
